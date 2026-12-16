@@ -36,7 +36,7 @@ tracing = "0.1"
 tracing-subscriber = { version = "0.3", features = ["env-filter", "json"] }
 uuid = { version = "1.16", features = ["v4", "serde"] }
 dirs = "5.0"
-console = "0.15"
+console = "0.16"
 indicatif = "0.17"
 cliclack = "0.3"
 async-trait = "0.1"

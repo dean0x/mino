@@ -664,7 +664,7 @@ dependencies = [
  "clap",
  "clap_complete",
  "cliclack",
- "console 0.15.11",
+ "console 0.16.2",
  "dirs",
  "futures-util",
  "hex",
