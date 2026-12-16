@@ -8,7 +8,7 @@
 # by the bootstrap script. Users can override any tool by placing their
 # own binary in ~/.local/bin/ — bootstrap won't overwrite real files.
 
-FROM fedora:43
+FROM fedora:45
 
 LABEL org.opencontainers.image.source="https://github.com/dean0x/mino"
 LABEL org.opencontainers.image.description="Mino base image with Claude Code and development tools"
