@@ -42,7 +42,7 @@ jobs:
       digest: ${{ steps.build.outputs.digest }}
     steps:
       - name: Checkout
-        uses: actions/checkout@v5
+        uses: actions/checkout@v7
 
       - name: Set up QEMU
         uses: docker/setup-qemu-action@v4
@@ -86,7 +86,7 @@ jobs:
     needs: [build-base]
     steps:
       - name: Checkout
-        uses: actions/checkout@v5
+        uses: actions/checkout@v7
 
       - name: Pull base image
         run: docker pull ${{ env.IMAGE_PREFIX }}-base:latest
